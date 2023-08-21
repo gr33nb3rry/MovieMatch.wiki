@@ -1,6 +1,6 @@
 # All OS's
 
-# Windows 
+## Windows 
 
-# Android
+### Android
 
